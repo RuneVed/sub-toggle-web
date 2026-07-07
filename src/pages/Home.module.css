@@ -1,0 +1,358 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--bg);
+  position: relative;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-lg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+}
+
+.brandRow {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  position: relative;
+}
+
+.brandWord {
+  font-size: 19px;
+  font-weight: 900;
+  color: var(--text);
+  letter-spacing: 2.5px;
+}
+
+.brandDot {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--accent);
+  margin: 0 2px;
+  text-shadow: 0 0 10px var(--accent);
+}
+
+.headerRight {
+  position: relative;
+}
+
+.accountBtn {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+}
+
+.accountBtn:hover {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.accountMenu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 4px);
+  background: var(--surface-alt);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  min-width: 160px;
+  z-index: 100;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.accountMenuItem {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: var(--space-md) var(--space-lg);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.accountMenuItem:hover {
+  background: var(--surface);
+}
+
+.accountMenuItemDanger {
+  color: var(--danger);
+}
+
+.scrollArea {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 100px;
+}
+
+.statsHeader {
+  padding: var(--space-lg);
+  padding-bottom: var(--space-lg);
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.totalRow {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: var(--space-xs);
+}
+
+.totalAmount {
+  font-size: 56px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.totalPer {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.annualLine {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-top: var(--space-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.savingLine {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-top: var(--space-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.statsRow {
+  display: flex;
+  align-items: center;
+  margin-top: var(--space-lg);
+  padding: var(--space-md) var(--space-lg);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.statValue {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.statValueWarn {
+  color: var(--warn);
+}
+
+.statLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.statDivider {
+  width: 1px;
+  height: 24px;
+  background: var(--border);
+}
+
+.errorBanner {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border-left: 3px solid var(--danger);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.errorBannerTitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--danger);
+  margin-bottom: 2px;
+}
+
+.warnBanner {
+  margin-top: var(--space-md);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border-left: 3px solid var(--warn);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.warnBannerTitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--warn);
+  margin-bottom: 2px;
+}
+
+.bannerLeft {
+  flex: 1;
+}
+
+.bannerText {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.bannerAction {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.bannerAction:hover {
+  color: var(--text);
+}
+
+.pendingBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+  padding: 10px var(--space-md);
+}
+
+.pendingDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--warn);
+  flex-shrink: 0;
+}
+
+.pendingBannerText {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.loadingRow {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-lg);
+}
+
+.loadingText {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--accent);
+}
+
+.empty {
+  padding: var(--space-xxxl);
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  text-align: center;
+}
+
+.emptyGlyph {
+  font-size: 64px;
+  color: var(--border-strong);
+}
+
+.emptyText {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.emptyHint {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.list {
+  padding-bottom: var(--space-md);
+}
+
+.fab {
+  position: fixed;
+  bottom: var(--space-xxl);
+  right: max(var(--space-lg), calc((100vw - 600px) / 2 + var(--space-lg)));
+  background: var(--accent);
+  padding: 14px var(--space-xl);
+  border-radius: var(--radius-pill);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 0 16px rgba(197, 255, 61, 0.45);
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+
+.fab:hover {
+  opacity: 0.9;
+}
+
+.fabPlus {
+  color: var(--bg);
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.fabText {
+  color: var(--bg);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+}

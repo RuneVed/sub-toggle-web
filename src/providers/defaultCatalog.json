@@ -1,0 +1,105 @@
+{
+  "_comment": "Bundled fallback catalog. Mirror to Supabase providers table in step 2; update both until step 2 lands.",
+  "version": 1,
+  "entries": [
+    {
+      "id": "netflix",
+      "displayName": "Netflix",
+      "defaultMonthlyCost": 169,
+      "urls": {
+        "cancel": "https://www.netflix.com/cancelplan",
+        "resume": "https://www.netflix.com/youraccount"
+      }
+    },
+    {
+      "id": "spotify",
+      "displayName": "Spotify",
+      "defaultMonthlyCost": 119,
+      "urls": {
+        "cancel": "https://www.spotify.com/account/subscription/",
+        "resume": "https://www.spotify.com/premium/"
+      }
+    },
+    {
+      "id": "primevideo",
+      "displayName": "Prime Video",
+      "defaultMonthlyCost": 89,
+      "urls": {
+        "cancel": "https://www.primevideo.com/settings",
+        "resume": "https://www.primevideo.com/"
+      }
+    },
+    {
+      "id": "max",
+      "displayName": "Max",
+      "defaultMonthlyCost": 129,
+      "urls": {
+        "cancel": "https://www.max.com/account",
+        "resume": "https://www.max.com/signup"
+      }
+    },
+    {
+      "id": "youtube",
+      "displayName": "YouTube Premium",
+      "defaultMonthlyCost": 139,
+      "urls": {
+        "cancel": "https://www.youtube.com/paid_memberships",
+        "resume": "https://www.youtube.com/premium"
+      }
+    },
+    {
+      "id": "microsoft365",
+      "displayName": "Microsoft 365",
+      "defaultMonthlyCost": 89,
+      "urls": {
+        "cancel": "https://account.microsoft.com/services",
+        "resume": "https://www.microsoft.com/microsoft-365"
+      }
+    },
+    {
+      "id": "claude",
+      "displayName": "Claude Pro",
+      "defaultMonthlyCost": 220,
+      "urls": {
+        "cancel": "https://claude.ai/settings/billing",
+        "resume": "https://claude.ai/upgrade"
+      }
+    },
+    {
+      "id": "claudemax",
+      "displayName": "Claude Max",
+      "defaultMonthlyCost": 1100,
+      "urls": {
+        "cancel": "https://claude.ai/settings/billing",
+        "resume": "https://claude.ai/upgrade"
+      }
+    },
+    {
+      "id": "evo",
+      "displayName": "Evo Fitness",
+      "defaultMonthlyCost": 399,
+      "urls": {
+        "cancel": "https://www.evofitness.no/min-side",
+        "resume": "https://www.evofitness.no/medlemskap"
+      }
+    },
+    {
+      "id": "appletv",
+      "displayName": "Apple TV+",
+      "defaultMonthlyCost": 99,
+      "urls": {
+        "cancel": "https://tv.apple.com/settings",
+        "resume": "https://tv.apple.com/"
+      }
+    },
+    {
+      "id": "skyshowtime",
+      "displayName": "SkyShowtime",
+      "defaultMonthlyCost": 109,
+      "urls": {
+        "cancel": "https://www.skyshowtime.com/account/subscription",
+        "resume": "https://www.skyshowtime.com/"
+      }
+    }
+  ]
+}

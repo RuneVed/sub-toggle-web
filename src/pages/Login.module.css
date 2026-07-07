@@ -1,0 +1,115 @@
+.container {
+  min-height: 100%;
+  background: var(--bg);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--space-xl);
+}
+
+.content {
+  width: 100%;
+  max-width: 420px;
+  padding-top: var(--space-xxxl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  color: var(--text);
+  margin-top: var(--space-xs);
+}
+
+.subtitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: var(--space-lg);
+}
+
+.inputWrap {
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: var(--space-md) var(--space-lg);
+}
+
+.input {
+  width: 100%;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-dim);
+}
+
+.codeInput {
+  font-size: 28px;
+  letter-spacing: 6px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.errorText {
+  font-size: 13px;
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.primaryBtn {
+  margin-top: var(--space-md);
+  background: var(--accent);
+  color: var(--bg);
+  padding: 14px var(--space-xl);
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  box-shadow: 0 0 16px rgba(197, 255, 61, 0.45);
+  transition: opacity 0.15s;
+  width: 100%;
+}
+
+.primaryBtn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.primaryBtnDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.secondaryLink {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: var(--space-md);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.secondaryLink:hover {
+  color: var(--text);
+}
